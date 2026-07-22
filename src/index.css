@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-shwa: #a3e635;
+  --color-shwa-dark: #65a30d;
+  --color-ink: #0a0e0a;
+  --color-panel: #121712;
+  --color-panel2: #1a211a;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: #f4f7f4;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
